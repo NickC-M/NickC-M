@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 😼 About Me:
 Recent graduate with an Associate of Applied Science in Software Development and hands-on experience building fullstack .NET web applications hosted on Azure. Proficient in C#, ASP.NET Core MVC, and Entity Framework Core, with<br>practical exposure to the full development lifecycle, Agile methodologies, and cloud deployment<br><br>Currently working on a project called Spine Wizard, which is a full-stack bookstore application using ASP.NET Core Web API, React, and SQL Server.<br>I am also working on a version 2 of Atlas TaskFlow which includes UI improvement and a cloud hosting provider switch.<br><br>Learning Right Now:<br>-React<br>-Alternative cloud hosting providers
 
 
@@ -12,4 +12,3 @@ Recent graduate with an Associate of Applied Science in Software Development and
 ![](https://streak-stats.demolab.com/?user=NickC-M&theme=rose_pine&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=NickC-M&theme=rose_pine&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
